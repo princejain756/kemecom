@@ -1,6 +1,6 @@
 import { Grade, Product, ProductCategory, MarketTrend } from "./types";
 
-export const APP_NAME = "KEMS Connect";
+export const APP_NAME = "QuickSteel";
 export const CURRENCY_SYMBOL = "₹";
 
 export const CATEGORIES = [
@@ -40,7 +40,7 @@ export const MOCK_PRODUCTS: Product[] = [
     unit: 'kg',
     stock: 1200,
     traderId: 't2',
-    traderName: 'KEMS Warehouse A',
+    traderName: 'QuickSteel Warehouse A',
     location: 'Whitefield',
     distance: 12,
     isVerified: true,

@@ -24,7 +24,7 @@ const KycScreen: React.FC<KycScreenProps> = ({ role, onComplete }) => {
     setTimeout(() => {
       setIsFetching(false);
       setFetched(true);
-      setBusinessName('KEMS Steel Works Pvt Ltd');
+      setBusinessName('QuickSteel Works Pvt Ltd');
       setAddress('Plot 45, Peenya Industrial Area, Phase 2, Bangalore - 560058');
       setPan('ABCDE1234F');
     }, 1500);

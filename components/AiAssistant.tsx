@@ -5,7 +5,7 @@ const AiAssistant: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [messages, setMessages] = useState<{text: string, from: 'user'|'ai'}[]>([
-    { text: "Hi! I'm KEMS AI. Ask me about steel prices or stock.", from: 'ai' }
+    { text: "Hi! I'm QuickSteel AI. Ask me about steel prices or stock.", from: 'ai' }
   ]);
   const [isLoading, setIsLoading] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
@@ -49,7 +49,7 @@ const AiAssistant: React.FC = () => {
         <div className="fixed bottom-36 md:bottom-24 right-4 w-80 bg-white rounded-2xl shadow-2xl z-40 border border-gray-100 flex flex-col overflow-hidden h-96">
           <div className="bg-indigo-600 p-3 text-white flex items-center">
             <div className="w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></div>
-            <h3 className="font-medium text-sm">KEMS Assistant</h3>
+            <h3 className="font-medium text-sm">QuickSteel Assistant</h3>
           </div>
           
           <div className="flex-1 p-3 overflow-y-auto bg-gray-50 space-y-3">

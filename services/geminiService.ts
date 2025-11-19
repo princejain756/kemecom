@@ -20,7 +20,7 @@ export const getAIAssistantResponse = async (userQuery: string): Promise<string>
   try {
     const response = await ai.models.generateContent({
       model: 'gemini-2.5-flash',
-      contents: `You are KEMS AI, a helpful assistant for a steel trading app. 
+      contents: `You are QuickSteel AI, a helpful assistant for a steel trading app. 
       User Query: "${userQuery}"
       
       Context:

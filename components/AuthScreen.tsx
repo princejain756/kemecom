@@ -34,7 +34,6 @@ const AuthScreen: React.FC<AuthScreenProps> = ({ onLoginSuccess }) => {
     <div className="min-h-screen bg-gradient-to-br from-gray-900 to-slate-800 flex items-center justify-center p-4">
       <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md p-8 animate-fade-in">
         <div className="text-center mb-8">
-          {/* <h1 className="text-2xl font-bold text-gray-900">KEMS Forging</h1> */}
           <p className="text-gray-500 text-sm mt-1">Connect with India's best steel network</p>
         </div>
 

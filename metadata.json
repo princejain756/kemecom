@@ -1,5 +1,5 @@
 {
-  "name": "KEMS QuickSteel",
+  "name": "QuickSteel",
   "description": "A quick-commerce style application for the steel and forging industry connecting traders and buyers with real-time stock, AI insights, and instant logistics.",
   "requestFramePermissions": [
     "camera",
